@@ -1,0 +1,15 @@
+build/
+bin/
+out/
+
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.app
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
